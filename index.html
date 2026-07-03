@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Java 后端开发工程师 - 在线简历">
+  <title>在线简历 | Java 后端开发工程师</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content fade-in">
+        <div class="hero-avatar">
+          <span class="avatar-placeholder">&lt;/&gt; </span>
+        </div>
+        <h1 class="hero-name" id="hero-name"></h1>
+        <p class="hero-title" id="hero-title"></p>
+        <p class="hero-summary" id="hero-summary"></p>
+        <div class="hero-contact" id="hero-contact"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Skills Section -->
+    <section class="section fade-in" id="skills-section">
+      <h2 class="section-title"><span class="title-icon">⚡</span> 技能栈</h2>
+      <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section fade-in" id="experience-section">
+      <h2 class="section-title"><span class="title-icon">💼</span> 工作经历</h2>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section fade-in" id="projects-section">
+      <h2 class="section-title"><span class="title-icon">🚀</span> 项目展示</h2>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section fade-in" id="education-section">
+      <h2 class="section-title"><span class="title-icon">🎓</span> 教育背景</h2>
+      <div class="education-card" id="education-card"></div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer fade-in">
+    <div class="container">
+      <p>Built with ❤️ by <span id="footer-name"></span></p>
+    </div>
+  </footer>
+
+  <!-- Resume Data -->
+  <script src="data/resume.js"></script>
+  <!-- Main Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
